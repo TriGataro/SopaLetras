@@ -1,0 +1,116 @@
+/* Tablero de letras, marcador y lista de palabras */
+#tablero {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  width: min(94vw, 540px);
+  aspect-ratio: 1;
+  background: var(--superficie);
+  border: 2px solid var(--texto);
+  border-radius: 12px;
+  padding: 6px;
+  user-select: none;
+  touch-action: none; /* permite arrastrar con el dedo sin desplazar la página */
+}
+
+.celda {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(0.9rem, 3.8vw, 1.4rem);
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.celda:hover { background: var(--hover); }
+
+.celda.encontrada {
+  background: var(--encontrada);
+  color: var(--encontrada-texto);
+}
+
+.celda.seleccionada {
+  background: var(--seleccion);
+  color: var(--seleccion-texto);
+}
+
+aside {
+  width: min(94vw, 260px);
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.marcador {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+#lista {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+
+#lista li.hecha {
+  text-decoration: line-through;
+  color: var(--hecha);
+  opacity: 0.8;
+}
+
+#mensaje {
+  margin-top: 14px;
+  font-weight: 700;
+  color: var(--acento);
+}
+
+/* Celulares y tabletas pequeñas: el panel pasa debajo del tablero */
+@media (max-width: 700px) {
+  aside { width: min(94vw, 540px); }
+}
+
+
+/* Tabla de los cinco mejores tiempos */
+.records {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--borde);
+  text-align: left;
+}
+
+.records h2 {
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+#lista-records {
+  padding-left: 28px;
+  display: grid;
+  gap: 6px;
+  font-size: 0.9rem;
+}
+
+#lista-records li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  background: var(--fondo);
+}
+
+#lista-records .record-tiempo {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+#lista-records .sin-records {
+  display: list-item;
+  opacity: 0.75;
+}

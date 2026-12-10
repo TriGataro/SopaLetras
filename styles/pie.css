@@ -1,0 +1,18 @@
+/* Pie de página */
+.pie {
+  padding: 16px 12px;
+  border-top: 1px solid var(--borde);
+  background: var(--superficie);
+}
+
+.pie a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--acento);
+  font-weight: 700;
+  text-decoration: none;
+  vertical-align: middle;
+}
+
+.pie a:hover { text-decoration: underline; }

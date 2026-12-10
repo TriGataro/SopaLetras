@@ -1,0 +1,6 @@
+/* Hoja de estilos principal: importa los archivos factorizados de esta carpeta. */
+@import url("temas.css");      /* Variables de color de cada tema */
+@import url("base.css");       /* Estructura general y cabecera */
+@import url("controles.css");  /* Selectores, casillas y botones */
+@import url("tablero.css");    /* Tablero, marcador y lista de palabras */
+@import url("pie.css");        /* Pie de página */

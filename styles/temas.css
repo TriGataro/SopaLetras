@@ -1,0 +1,84 @@
+/* Temas de colores. Se activan con el atributo data-tema del elemento <html>. */
+
+/* Tema por defecto (Claro) */
+:root,
+:root[data-tema="claro"] {
+  color-scheme: light;
+  --fondo: #fdfbf5;
+  --superficie: #ffffff;
+  --texto: #1f2a44;
+  --acento: #d9480f;
+  --texto-acento: #ffffff;
+  --borde: #ddd6c5;
+  --hover: #f1ece0;
+  --seleccion: #ffd43b;
+  --seleccion-texto: #1f2a44;
+  --encontrada: #a9e3b4;
+  --encontrada-texto: #1f2a44;
+  --hecha: #2b8a3e;
+}
+
+:root[data-tema="oscuro"] {
+  color-scheme: dark;
+  --fondo: #12151f;
+  --superficie: #1b2030;
+  --texto: #e8ebf3;
+  --acento: #ff8a4c;
+  --texto-acento: #1b1306;
+  --borde: #343c54;
+  --hover: #272e45;
+  --seleccion: #ffd43b;
+  --seleccion-texto: #1b1306;
+  --encontrada: #237a3b;
+  --encontrada-texto: #ffffff;
+  --hecha: #69db7c;
+}
+
+:root[data-tema="oceano"] {
+  color-scheme: light;
+  --fondo: #eaf4fb;
+  --superficie: #ffffff;
+  --texto: #0b2540;
+  --acento: #0b6bcb;
+  --texto-acento: #ffffff;
+  --borde: #b8d4ea;
+  --hover: #dcecf8;
+  --seleccion: #ffd43b;
+  --seleccion-texto: #0b2540;
+  --encontrada: #9be0c0;
+  --encontrada-texto: #0b2540;
+  --hecha: #0a7a4a;
+}
+
+:root[data-tema="sepia"] {
+  color-scheme: light;
+  --fondo: #f4ecd8;
+  --superficie: #fbf6e9;
+  --texto: #3b2f1e;
+  --acento: #8a4b14;
+  --texto-acento: #ffffff;
+  --borde: #d6c7a1;
+  --hover: #eadfc2;
+  --seleccion: #f2c14e;
+  --seleccion-texto: #3b2f1e;
+  --encontrada: #b7d9a0;
+  --encontrada-texto: #3b2f1e;
+  --hecha: #3d7a22;
+}
+
+/* Alto contraste: pensado para facilitar la lectura */
+:root[data-tema="contraste"] {
+  color-scheme: dark;
+  --fondo: #000000;
+  --superficie: #000000;
+  --texto: #ffffff;
+  --acento: #ffe600;
+  --texto-acento: #000000;
+  --borde: #ffffff;
+  --hover: #333333;
+  --seleccion: #ffe600;
+  --seleccion-texto: #000000;
+  --encontrada: #00c853;
+  --encontrada-texto: #000000;
+  --hecha: #00e676;
+}

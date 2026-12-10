@@ -1,0 +1,57 @@
+/* Controles del juego: selectores, casilla y botones */
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px 16px;
+  margin: 18px 12px;
+}
+
+.campo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.casilla {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+}
+
+select,
+button {
+  font: inherit;
+  min-height: 44px; /* tamaño cómodo para tocar en el celular */
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--borde);
+}
+
+select {
+  background: var(--superficie);
+  color: var(--texto);
+}
+
+button {
+  background: var(--acento);
+  color: var(--texto-acento);
+  border-color: var(--acento);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover { filter: brightness(1.1); }
+
+button.secundario {
+  background: transparent;
+  color: var(--acento);
+}
+
+/* Celulares: los controles ocupan el ancho disponible */
+@media (max-width: 600px) {
+  .campo { width: 100%; justify-content: space-between; max-width: 340px; }
+  .campo select { flex: 1; max-width: 200px; }
+}
